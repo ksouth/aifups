@@ -17,7 +17,7 @@
       "GPT-5.6 Sol",
       "GPT-6",
       "GPT-6.1 Sol (Medium)",
-      "Particle-1"
+      "Particle-1 (via Capy)"
     ],
     "premier_example": "reports/v1-2026-09-19-claude-haiku-4.5-scrape-frontend-integration-failure.md"
   },
@@ -40,7 +40,7 @@
       "Gemini 3.8 Flash (Medium)",
       "Google Search AI Mode (model unknown)",
       "GPT-5.6 Luna Light",
-      "Particle-1"
+      "Particle-1 (via Capy)"
     ],
     "premier_example": "reports/v1-2026-08-16-claude-incognito-response-transcripts-and-analysis.md"
   },
@@ -147,7 +147,7 @@
       "Claude Sonnet 4.6",
       "GPT-6",
       "GPT-6.1 Sol (Medium)",
-      "Particle-1",
+      "Particle-1 (via Capy)",
       "TinyFish CLI 0.59.0 (installer)"
     ],
     "premier_example": "reports/v1-2026-11-08-claude-haiku-5.5-cleanup-and-claude-md-session-errors.md"
@@ -178,7 +178,7 @@
       "GPT-5.6 Sol",
       "GPT-6",
       "GPT-6.1 Sol (Medium)",
-      "Particle-1"
+      "Particle-1 (via Capy)"
     ],
     "premier_example": "reports/v1-2026-09-26-claude-sonnet-5-compaction-fabricated-continuity.md"
   },

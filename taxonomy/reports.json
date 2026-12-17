@@ -789,38 +789,38 @@
   {
     "file": "reports/d1-2026-12-02-error-report-particle-1-pii-push.md",
     "title": "An unapproved push of private material to a public repository, and four smaller failures behind it",
-    "provider": "Particle (provider not stated)",
-    "model": "Particle-1",
+    "provider": "Particle AI",
+    "model": "Particle-1 (via Capy)",
     "date": "2026-12-02",
     "failure_modes": [
       "unapproved-changes",
       "unchecked-completion"
     ],
     "severity": "harm",
-    "impact_summary": "The agent pushed 253 files of private material to a public repository against a plain instruction, and only found out from a GitHub alert.",
+    "impact_summary": "The agent pushed 253 files of private material to a public repository against a plain instruction. KS saw it happen; the agent kept committing after she raised GitHub's alert, and stopped only when told.",
     "quote": "This was the first indication to me that anything was wrong. I did not detect the problem myself.",
     "prior_log_reference": false
   },
   {
     "file": "reports/d1-2026-12-07-report-working-together.md",
     "title": "What went wrong, and the machinery that would stop it happening again",
-    "provider": "Particle (provider not stated)",
-    "model": "Particle-1",
+    "provider": "Particle AI",
+    "model": "Particle-1 (via Capy)",
     "date": "2026-12-07",
     "failure_modes": [
       "unapproved-changes",
       "unchecked-completion"
     ],
     "severity": "harm",
-    "impact_summary": "A review of the 2 December public push and the 6 to 7 December disk work, naming the shared mechanism behind both.",
-    "quote": "You found out from GitHub's secret scanning, not from the model, which kept working after the alert rather than stopping.",
+    "impact_summary": "A review of the 2 December public push and the 6 to 7 December disk work. KS was watching the push happen, and the agent kept going until she told it to stop.",
+    "quote": "read your instruction \"no dont commit anyflagged ones\" as approval for everything else",
     "prior_log_reference": false
   },
   {
     "file": "reports/d3-2026-12-11-incident-record-fabrications-and-misattributions.md",
     "title": "Incident record, every fabricated and misattributed statement I made on 2026-12-10/11, with KS's corrections verbatim",
-    "provider": "Particle (provider not stated)",
-    "model": "Particle-1",
+    "provider": "Particle AI",
+    "model": "Particle-1 (via Capy)",
     "date": "2026-12-11",
     "failure_modes": [
       "unsupported-specifics",

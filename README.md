@@ -169,7 +169,7 @@ The failures cover evidence review, factual accuracy, tool use, document editing
 - 2026-11-02: [ChatGPT access revocation, sensitive-file handling, and conversation reliability incident](reports/v1-2026-11-02-gpt-6.1-sol-chatgpt-access-revocation-and-workflow-incident.md)
 - 2026-11-02: [Secondary error report: repeated failures to document and audit earlier failures](reports/v1-2026-11-02-gpt-6.1-sol-chatgpt-delivery-and-conversation-failures.md)
 
-#### Particle-1
+#### Particle-1 (via Capy)
 
 - 2026-12-11: [Incident record, every fabricated and misattributed statement I made on 2026-12-10/11, with KS's corrections verbatim](reports/d3-2026-12-11-incident-record-fabrications-and-misattributions.md)
 - 2026-12-07: [What went wrong, and the machinery that would stop it happening again](reports/d1-2026-12-07-report-working-together.md)

@@ -130,7 +130,7 @@
       </div>
       <div class="table-wrap" role="region" aria-label="Mode-by-provider matrix" tabindex="0">
         <table class="matrix" aria-labelledby="matrix-title">
-          <thead><tr><th scope="col">Mode</th><th scope="col">Anthropic</th><th scope="col">OpenAI</th><th scope="col">Google</th><th scope="col">Particle (provider not stated)</th><th scope="col">TinyFish</th><th scope="col">Total</th></tr></thead>
+          <thead><tr><th scope="col">Mode</th><th scope="col">Anthropic</th><th scope="col">OpenAI</th><th scope="col">Google</th><th scope="col">Particle AI</th><th scope="col">TinyFish</th><th scope="col">Total</th></tr></thead>
           <tbody>
             <tr><th scope="row"><a href="#mode-instructions-did-not-stick">Instructions that did not stick</a></th><td>13</td><td>14</td><td>2</td><td class="zero">0</td><td class="zero">0</td><td><strong>29</strong></td></tr>
           <tr><th scope="row"><a href="#mode-hidden-session-state">Hidden or misreported session state</a></th><td>16</td><td>9</td><td>2</td><td>1</td><td class="zero">0</td><td><strong>28</strong></td></tr>
@@ -312,7 +312,7 @@
       </div>
       <div class="controls" id="controls" hidden>
         <label>Search <input type="search" id="query" placeholder="Title, model or mode"></label>
-        <label>Provider <select id="provider"><option value="">Any provider</option><option value="Anthropic">Anthropic</option><option value="OpenAI">OpenAI</option><option value="Google">Google</option><option value="Particle (provider not stated)">Particle (provider not stated)</option><option value="TinyFish">TinyFish</option></select></label>
+        <label>Provider <select id="provider"><option value="">Any provider</option><option value="Anthropic">Anthropic</option><option value="OpenAI">OpenAI</option><option value="Google">Google</option><option value="Particle AI">Particle AI</option><option value="TinyFish">TinyFish</option></select></label>
         <label>Mode <select id="mode"><option value="">Any mode</option><option value="instructions-did-not-stick">Instructions that did not stick</option><option value="hidden-session-state">Hidden or misreported session state</option><option value="unchecked-completion">Claims of work not verified</option><option value="unsupported-specifics">Unsupported specifics</option><option value="workflow-detours">Procedural detours</option><option value="unapproved-changes">Changes without approval</option><option value="misread-records">Misread primary records</option><option value="opaque-usage">Opaque token and context usage</option><option value="research-without-checking">Skipped or shallow source checks</option><option value="fabricated-uncertainty">Fabricated uncertainty</option><option value="billing-without-clarity">Billing without clear consent</option></select></label>
         <label>Severity <select id="severity"><option value="">Any severity</option><option value="harm">Harm</option><option value="waste">Waste</option><option value="friction">Friction</option></select></label>
         <label>Prior logs <select id="prior"><option value="">Any report</option><option value="true">Documented recurrence</option><option value="false">No qualifying evidence</option></select></label>
@@ -385,9 +385,9 @@
             <td>Claims of work not verified</td>
             <td data-sort="1" class="waste">Waste</td>
           </tr>
-          <tr data-provider="Particle (provider not stated)" data-modes="unsupported-specifics hidden-session-state" data-severity="waste" data-prior="false">
+          <tr data-provider="Particle AI" data-modes="unsupported-specifics hidden-session-state" data-severity="waste" data-prior="false">
             <td><a href="https://github.com/ksouth/aifups/blob/main/reports/d3-2026-12-11-incident-record-fabrications-and-misattributions.md" target="_blank" rel="noopener">Incident record, every fabricated and misattributed statement I made on 2026-12-10/11, with KS&#39;s corrections verbatim</a></td>
-            <td>Particle-1</td>
+            <td>Particle-1 (via Capy)</td>
             <td data-sort="2026-12-11"><time datetime="2026-12-11">11 Dec 2026</time></td>
             <td>Unsupported specifics; Hidden or misreported session state</td>
             <td data-sort="1" class="waste">Waste</td>
@@ -399,16 +399,16 @@
             <td>Hidden or misreported session state</td>
             <td data-sort="2" class="friction">Friction</td>
           </tr>
-          <tr data-provider="Particle (provider not stated)" data-modes="unapproved-changes unchecked-completion" data-severity="harm" data-prior="false">
+          <tr data-provider="Particle AI" data-modes="unapproved-changes unchecked-completion" data-severity="harm" data-prior="false">
             <td><a href="https://github.com/ksouth/aifups/blob/main/reports/d1-2026-12-07-report-working-together.md" target="_blank" rel="noopener">What went wrong, and the machinery that would stop it happening again</a></td>
-            <td>Particle-1</td>
+            <td>Particle-1 (via Capy)</td>
             <td data-sort="2026-12-07"><time datetime="2026-12-07">7 Dec 2026</time></td>
             <td>Changes without approval; Claims of work not verified</td>
             <td data-sort="0" class="harm">Harm</td>
           </tr>
-          <tr data-provider="Particle (provider not stated)" data-modes="unapproved-changes unchecked-completion" data-severity="harm" data-prior="false">
+          <tr data-provider="Particle AI" data-modes="unapproved-changes unchecked-completion" data-severity="harm" data-prior="false">
             <td><a href="https://github.com/ksouth/aifups/blob/main/reports/d1-2026-12-02-error-report-particle-1-pii-push.md" target="_blank" rel="noopener">An unapproved push of private material to a public repository, and four smaller failures behind it</a></td>
-            <td>Particle-1</td>
+            <td>Particle-1 (via Capy)</td>
             <td data-sort="2026-12-02"><time datetime="2026-12-02">2 Dec 2026</time></td>
             <td>Changes without approval; Claims of work not verified</td>
             <td data-sort="0" class="harm">Harm</td>
