@@ -3,11 +3,11 @@ name: CHANGELOG.md
 title: "Changelog, aifups"
 type: changelog, markdown, .md
 version: v1
-status: "current, 2026-12-07"
+status: "current, 2026-12-18"
 description: "Dated log of what changed in ksouth/aifups, newest first. Section B keeps the log from before the 2026-12-07 rebuild, unchanged."
 contributors: "@ksouth, human, owner. Claude Opus 5.5, AI, writer. Earlier entries by ChatGPT, Claude Code, and Claude."
 created: 2026-09-13
-updated: 2026-12-07 07:50 AEDT
+updated: 2026-12-18
 tags: changelog, aifups
 requires: none
 provides: none
@@ -21,6 +21,18 @@ deviations: none
 # Changelog
 
 What changed, and when, newest first. Add a line in the same commit as the change.
+
+## 2026-12-18: fourteen reports added, folders, new privacy register
+
+1. Added 14 reports dated 2026-11-05 to 2026-12-17, each checked for privacy first (see [`privacy-register.md`](privacy-register.md)). Four were renamed to the `version-date-title` standard.
+2. Classified the 14 in `taxonomy/reports.json` and rebuilt the dashboard and README index: 61 reports under 29 models. The classifications are Claude's first pass, for KS to check.
+3. Added `archive/` and `TO REMOVE/` at the root, and `archive/` in `reports/`, `docs/`, `scripts/`, `taxonomy/`, and `templates/`, each with a short README so git keeps it.
+4. Moved out of the repo folder, to KS's local storage: `d2-2026-12-14-gif-download-audit.md` (superseded by d3) and `d1-2026-12-11-ksouth-dashboard-workflow-incident-report.md` (an earlier copy of the same incident). The archive folders hold only their READMEs.
+5. Replaced the privacy register with a fresh one (v2). The old one was moved out of the repo folder at KS's decision.
+6. Added `d2-2026-12-18-codex-gif-session-local-file-evidence-review.md`, a companion to the d3 GIF audit built from the Codex app's own session logs, for 62 reports in all.
+7. Held back, outside git: a Google privacy report and a dashboard incident report, for KS to review.
+
+Claude Opus 5.5, Claude Code CLI (OSX), 2026-12-18.
 
 ## A. 2026-12-07: rebuild from reviewed reports
 

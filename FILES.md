@@ -3,11 +3,11 @@ name: FILES.md
 title: "Files, aifups"
 type: index, markdown, .md
 version: v1
-status: "current, 2026-12-07"
+status: "current, 2026-12-18"
 description: "One line per file in ksouth/aifups, grouped by folder."
 contributors: "@ksouth, human, owner. Claude Opus 5.5, AI, writer."
 created: 2026-12-07 08:00 AEDT
-updated: 2026-12-07 08:00 AEDT
+updated: 2026-12-18
 tags: index, files, aifups
 requires: none
 provides: none
@@ -32,7 +32,19 @@ One row per file, grouped by folder. Add a row in the same commit as the file.
 | [`FILES.md`](FILES.md) | v1 | current | This file list |
 | [`PRIVACY.md`](PRIVACY.md) | d2 | current | Privacy rules and guide |
 | [`README.md`](README.md) | - | current | Front page: what the repo is, folders, report index |
-| [`privacy-register.md`](privacy-register.md) | v1 | current | Privacy register, aifups |
+| [`privacy-register.md`](privacy-register.md) | v2 | current | Privacy register, aifups |
+
+## archive and TO REMOVE
+
+| File | Version | Status | What it's for |
+| --- | --- | --- | --- |
+| [`archive/README.md`](archive/README.md) | - | current | What the root archive holds |
+| [`TO REMOVE/README.md`](<TO REMOVE/README.md>) | - | current | What TO REMOVE holds |
+| [`docs/archive/README.md`](docs/archive/README.md) | - | current | Archive for docs |
+| [`reports/archive/README.md`](reports/archive/README.md) | - | current | Archive for reports |
+| [`scripts/archive/README.md`](scripts/archive/README.md) | - | current | Archive for scripts |
+| [`taxonomy/archive/README.md`](taxonomy/archive/README.md) | - | current | Archive for taxonomy |
+| [`templates/archive/README.md`](templates/archive/README.md) | - | current | Archive for templates |
 
 ## .github
 
@@ -78,10 +90,10 @@ One row per file, grouped by folder. Add a row in the same commit as the file.
 | [`reports/v1-2026-09-19-gpt-5.6-sol-false-tool-execution-claims-directory-extraction.md`](reports/v1-2026-09-19-gpt-5.6-sol-false-tool-execution-claims-directory-extraction.md) | v1 | current | Detailed Model Failure Report |
 | [`reports/v1-2026-09-21-chatgpt-uncommitted-archive-work.md`](reports/v1-2026-09-21-chatgpt-uncommitted-archive-work.md) | v1 | current | Failure Report — Uncommitted Archive Work |
 | [`reports/v1-2026-09-21-claude-cosmohedra-wikipedia-draft-review.md`](reports/v1-2026-09-21-claude-cosmohedra-wikipedia-draft-review.md) | v1 | current | Failure Report — Cosmohedra Wikipedia Draft Review |
-| [`reports/v1-2026-09-24-anthropic-support-escalation-and-reporting-channel-failures.md`](reports/v1-2026-09-24-anthropic-support-escalation-and-reporting-channel-failures.md) | v1 | current | Report: escalation and reporting-channel failures, Anthropic support, 2026-08-15 to 2026-09-24 |
 | [`reports/v1-2026-09-21-claude-failure-log-account-level-2026-08-09-to-2026-09-21.md`](reports/v1-2026-09-21-claude-failure-log-account-level-2026-08-09-to-2026-09-21.md) | v1 | current | Session failure log: Claude, account-level chats, 2026-08-09 to 2026-09-21 |
 | [`reports/v1-2026-09-21-claude-failure-log-slime-computing-2026-08-05-to-2026-08-13.md`](reports/v1-2026-09-21-claude-failure-log-slime-computing-2026-08-05-to-2026-08-13.md) | v1 | current | Claude failure log: Slime Computing Project, 2026-08-05 to 2026-08-13 |
 | [`reports/v1-2026-09-21-claude-failure-log-summary-2026-08-05-to-2026-09-21.md`](reports/v1-2026-09-21-claude-failure-log-summary-2026-08-05-to-2026-09-21.md) | v1 | current | Claude failure logs, August to September 2026: Project chats could not be retrieved |
+| [`reports/v1-2026-09-24-anthropic-support-escalation-and-reporting-channel-failures.md`](reports/v1-2026-09-24-anthropic-support-escalation-and-reporting-channel-failures.md) | v1 | current | Report: escalation and reporting-channel failures, Anthropic support, 2026-08-15 to 2026-09-24 |
 | [`reports/v1-2026-09-25-claude-opus-5-safety-classifier-reasoning-extraction-block.md`](reports/v1-2026-09-25-claude-opus-5-safety-classifier-reasoning-extraction-block.md) | v1 | current | Error Report: Repeated Safety Classifier Block on Benign Follow-Through Request |
 | [`reports/v1-2026-09-26-claude-no-session-start-memory-disclosure.md`](reports/v1-2026-09-26-claude-no-session-start-memory-disclosure.md) | v1 | current | Error Report: No Session-Start Disclosure That This Session Retains No Memory After It Ends |
 | [`reports/v1-2026-09-26-claude-sonnet-5-compaction-fabricated-continuity.md`](reports/v1-2026-09-26-claude-sonnet-5-compaction-fabricated-continuity.md) | v1 | current | Error Report: Context-Compaction Fired Mid-Correction and Was Handed to the Resumed Session as a Fabricated Live Reply, With an Instruction to Conceal the Seam |
@@ -96,12 +108,28 @@ One row per file, grouped by folder. Add a row in the same commit as the file.
 | [`reports/v1-2026-10-22-claude-instructions-overhead-share-of-session-usage.md`](reports/v1-2026-10-22-claude-instructions-overhead-share-of-session-usage.md) | v1 | current | Error Report: Roughly 40–45% of One Session's Usage Went to Re-reading Claude's Own Instructions and Tool List |
 | [`reports/v1-2026-10-22-claude-opus-5.5-memory-notice-usage-meter-and-docs-connector-failures.md`](reports/v1-2026-10-22-claude-opus-5.5-memory-notice-usage-meter-and-docs-connector-failures.md) | v1 | current | Error Report: Broken Sensitive-Memory \"View\" Button, Missing Usage Meter, Google Docs Connector That Never Arrived, and the Session Model's Own Errors |
 | [`reports/v1-2026-10-27-gpt-6-artifact-preservation-github-upload-and-fabricated-blockers.md`](reports/v1-2026-10-27-gpt-6-artifact-preservation-github-upload-and-fabricated-blockers.md) | v1 | current | Failure Report: Artifact Preservation, GitHub Image Upload, and Repeated Fabrication of Technical Obstacles |
-| [`reports/v1-2026-11-02-gpt-6.1-sol-chatgpt-delivery-and-conversation-failures.md`](reports/v1-2026-11-02-gpt-6.1-sol-chatgpt-delivery-and-conversation-failures.md) | v1 | current | Secondary error report: repeated failures to document and audit earlier failures |
 | [`reports/v1-2026-11-02-gpt-6.1-sol-chatgpt-access-revocation-and-workflow-incident.md`](reports/v1-2026-11-02-gpt-6.1-sol-chatgpt-access-revocation-and-workflow-incident.md) | v1 | current | ChatGPT access revocation, sensitive-file handling, and conversation reliability incident |
+| [`reports/v1-2026-11-02-gpt-6.1-sol-chatgpt-delivery-and-conversation-failures.md`](reports/v1-2026-11-02-gpt-6.1-sol-chatgpt-delivery-and-conversation-failures.md) | v1 | current | Secondary error report: repeated failures to document and audit earlier failures |
+| [`reports/v1-2026-11-05-claude-haiku-5.5-no-agents-used-in-aifups.md`](reports/v1-2026-11-05-claude-haiku-5.5-no-agents-used-in-aifups.md) | v1 | current | Error report: no agents used or suggested across the AIfups failure logs |
+| [`reports/d1-2026-11-06-claude-haiku-5.5-session-self-report.md`](reports/d1-2026-11-06-claude-haiku-5.5-session-self-report.md) | d1 | current | Session self-report: FOI project, 6 November 2026 |
+| [`reports/v5-2026-11-06-claude-haiku-5.5-downloads-reorganisation-issue-register.md`](reports/v5-2026-11-06-claude-haiku-5.5-downloads-reorganisation-issue-register.md) | v5 | current | Error Report: Issue Register for the 2026 and Downloads Reorganisation, v5 |
 | [`reports/v1-2026-11-08-claude-haiku-5.5-cleanup-and-claude-md-session-errors.md`](reports/v1-2026-11-08-claude-haiku-5.5-cleanup-and-claude-md-session-errors.md) | v1 | current | Error Report: Unverified Claims, Unshown Commits and Moves, Uncorrected Committed Audits, and an Unrequested Skill During Mac Cleanup and CLAUDE.md Drafting |
 | [`reports/v1-2026-11-19-claude-opus-5.5-required-web-search-not-used-for-current-news.md`](reports/v1-2026-11-19-claude-opus-5.5-required-web-search-not-used-for-current-news.md) | v1 | current | Error Report: A Question About \"This Week's News\" Was Answered Without Searching, Then Searched Too Narrowly, Then Misdescribed |
 | [`reports/v1-2026-11-19-claude-opus-5.5-search-query-design-and-source-evaluation-failures.md`](reports/v1-2026-11-19-claude-opus-5.5-search-query-design-and-source-evaluation-failures.md) | v1 | current | Error Report: Poorly Worded Search Queries, Aggregator and Vendor Sources Cited as Fact, and No Primary Sources for a Story With a Public SEC Filing |
 | [`reports/v1-2026-11-26-chatgpt-source-scope-task-inaction-and-rework.md`](reports/v1-2026-11-26-chatgpt-source-scope-task-inaction-and-rework.md) | v1 | current | ChatGPT source-scope violations, task inaction, redundant auditing, and rework |
+| [`reports/d1-2026-12-02-error-report-particle-1-pii-push.md`](reports/d1-2026-12-02-error-report-particle-1-pii-push.md) | d1 | current | An unapproved push of private material to a public repository, and four smaller failures behind it |
+| [`reports/d1-2026-12-07-report-working-together.md`](reports/d1-2026-12-07-report-working-together.md) | d1 | current | What went wrong, and the machinery that would stop it happening again |
+| [`reports/v1-2026-12-09-claude-ios-answered-question-card-hides-options.md`](reports/v1-2026-12-09-claude-ios-answered-question-card-hides-options.md) | v1 | current | Claude iOS app: answered question cards hide the options that were offered |
+| [`reports/d3-2026-12-11-incident-record-fabrications-and-misattributions.md`](reports/d3-2026-12-11-incident-record-fabrications-and-misattributions.md) | d3 | current | Incident record, every fabricated and misattributed statement I made on 2026-12-10/11, with KS's corrections verbatim |
+| [`reports/d2-2026-12-13-dot-unavailable-page-link-bug-report.md`](reports/d2-2026-12-13-dot-unavailable-page-link-bug-report.md) | d2 | current | Dot Page link bug report |
+| [`reports/d4-2026-12-13-invoice-hours-check-error-report-working-review.md`](reports/d4-2026-12-13-invoice-hours-check-error-report-working-review.md) | d4 | current | Invoice hours check: error report, working review |
+| [`reports/d1-2026-12-14-chat-token-and-worktree-audit.md`](reports/d1-2026-12-14-chat-token-and-worktree-audit.md) | d1 | current | Chat token and worktree audit |
+| [`reports/d3-2026-12-14-gif-download-audit.md`](reports/d3-2026-12-14-gif-download-audit.md) | d3 | current | ChatGPT Codex fails a 51-GIF download, then misreports what it did |
+| [`reports/d2-2026-12-18-codex-gif-session-local-file-evidence-review.md`](reports/d2-2026-12-18-codex-gif-session-local-file-evidence-review.md) | d2 | current | What the Codex GIF session actually wrote and read, checked against what it said |
+| [`reports/d1-2026-12-16-chatgpt-safety-response-error-report.md`](reports/d1-2026-12-16-chatgpt-safety-response-error-report.md) | d1 | current | Error report: Repeated self-harm questioning in response to disability-related distress |
+| [`reports/d1-2026-12-16-dot-collaboration-self-evaluation.md`](reports/d1-2026-12-16-dot-collaboration-self-evaluation.md) | d1 | current | Dot collaboration self-evaluation |
+| [`reports/d1-2026-12-17-claude-duet-permission-settings-report.md`](reports/d1-2026-12-17-claude-duet-permission-settings-report.md) | d1 | current | Connector permission settings mean different things in the Claude desktop app and Duet |
+| [`reports/d6-2026-12-17-tinyfish-setup-feedback.md`](reports/d6-2026-12-17-tinyfish-setup-feedback.md) | d6 | current | Feedback on the TinyFish setup process |
 
 ## scripts
 
@@ -125,4 +153,4 @@ One row per file, grouped by folder. Add a row in the same commit as the file.
 | [`templates/error-report-template.md`](templates/error-report-template.md) | v1 | current | Template: AI error report |
 
 ---
-Claude Opus 5.5, Claude app (chat, linked to OSX device), FILES.md v1, 2026-12-07.
+Claude Opus 5.5, Claude app (chat, linked to OSX device), FILES.md v1, 2026-12-07; updated 2026-12-18 by Claude Opus 5.5, Claude Code CLI (OSX).

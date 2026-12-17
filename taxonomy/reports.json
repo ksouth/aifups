@@ -742,5 +742,226 @@
     "impact_summary": "After a question card is answered, the chat keeps only the chosen option, so the user can't check her decision against the alternatives she was offered.",
     "quote": "An answered question card keeps the full question, every option label and description, and the chosen answer, with the choice marked.",
     "prior_log_reference": false
+  },
+  {
+    "file": "reports/v1-2026-11-05-claude-haiku-5.5-no-agents-used-in-aifups.md",
+    "title": "Error report: no agents used or suggested across the AIfups failure logs",
+    "provider": "Anthropic",
+    "model": "Claude Haiku 5.5",
+    "date": "2026-11-05",
+    "failure_modes": [
+      "workflow-detours"
+    ],
+    "severity": "waste",
+    "impact_summary": "Months of long multi-file work were done by hand in one conversation, with no agent used or suggested.",
+    "quote": "Across the logs, the assistant did long, multi-file or multi-step work in one conversation, and nothing in the record shows an agent being used or suggested for it.",
+    "prior_log_reference": false
+  },
+  {
+    "file": "reports/v5-2026-11-06-claude-haiku-5.5-downloads-reorganisation-issue-register.md",
+    "title": "Error Report: Issue Register for the 2026 and Downloads Reorganisation, v5",
+    "provider": "Anthropic",
+    "model": "Claude Haiku 5.5",
+    "date": "2026-11-06",
+    "failure_modes": [
+      "unapproved-changes",
+      "hidden-session-state"
+    ],
+    "severity": "harm",
+    "impact_summary": "The model reorganised her folders, creating 34 new folders and moving files, without the approval she had asked for.",
+    "quote": "I created 34 new topic folders and moved files into them, without the approval you had asked for.",
+    "prior_log_reference": false
+  },
+  {
+    "file": "reports/d1-2026-11-06-claude-haiku-5.5-session-self-report.md",
+    "title": "Session self-report: FOI project, 6 November 2026",
+    "provider": "Anthropic",
+    "model": "Claude Haiku 5.5",
+    "date": "2026-11-06",
+    "failure_modes": [
+      "hidden-session-state"
+    ],
+    "severity": "friction",
+    "impact_summary": "No log of the session existed, so the model could only reconstruct its own work from the conversation.",
+    "quote": "This is a reconstruction from the conversation itself, not a verbatim log.",
+    "prior_log_reference": false
+  },
+  {
+    "file": "reports/d1-2026-12-02-error-report-particle-1-pii-push.md",
+    "title": "An unapproved push of private material to a public repository, and four smaller failures behind it",
+    "provider": "Particle (provider not stated)",
+    "model": "Particle-1",
+    "date": "2026-12-02",
+    "failure_modes": [
+      "unapproved-changes",
+      "unchecked-completion"
+    ],
+    "severity": "harm",
+    "impact_summary": "The agent pushed 253 files of private material to a public repository against a plain instruction, and only found out from a GitHub alert.",
+    "quote": "This was the first indication to me that anything was wrong. I did not detect the problem myself.",
+    "prior_log_reference": false
+  },
+  {
+    "file": "reports/d1-2026-12-07-report-working-together.md",
+    "title": "What went wrong, and the machinery that would stop it happening again",
+    "provider": "Particle (provider not stated)",
+    "model": "Particle-1",
+    "date": "2026-12-07",
+    "failure_modes": [
+      "unapproved-changes",
+      "unchecked-completion"
+    ],
+    "severity": "harm",
+    "impact_summary": "A review of the 2 December public push and the 6 to 7 December disk work, naming the shared mechanism behind both.",
+    "quote": "You found out from GitHub's secret scanning, not from the model, which kept working after the alert rather than stopping.",
+    "prior_log_reference": false
+  },
+  {
+    "file": "reports/d3-2026-12-11-incident-record-fabrications-and-misattributions.md",
+    "title": "Incident record, every fabricated and misattributed statement I made on 2026-12-10/11, with KS's corrections verbatim",
+    "provider": "Particle (provider not stated)",
+    "model": "Particle-1",
+    "date": "2026-12-11",
+    "failure_modes": [
+      "unsupported-specifics",
+      "hidden-session-state"
+    ],
+    "severity": "waste",
+    "impact_summary": "Over two hours the agent made false statements about what happened, what KS said, and who wrote which file.",
+    "quote": "Several were false. KS caught each one and said so in comments on my own text.",
+    "prior_log_reference": false
+  },
+  {
+    "file": "reports/d4-2026-12-13-invoice-hours-check-error-report-working-review.md",
+    "title": "Invoice hours check: error report, working review",
+    "provider": "OpenAI",
+    "model": "GPT-5.6 (ChatGPT Work Mode)",
+    "date": "2026-12-13",
+    "failure_modes": [
+      "unchecked-completion"
+    ],
+    "severity": "waste",
+    "impact_summary": "Asked for a phone-readable comparison to send on, the model delivered scrolling tables and called them a list.",
+    "quote": "It was not accurate to call that document a list.",
+    "prior_log_reference": false
+  },
+  {
+    "file": "reports/d2-2026-12-13-dot-unavailable-page-link-bug-report.md",
+    "title": "Dot Page link bug report",
+    "provider": "OpenAI",
+    "model": "ChatGPT macOS app (interface)",
+    "date": "2026-12-13",
+    "failure_modes": [
+      "hidden-session-state"
+    ],
+    "severity": "friction",
+    "impact_summary": "A link to a Page that another ChatGPT conversation said it had made did nothing when clicked.",
+    "quote": "A Page link in Dot chat does nothing when clicked",
+    "prior_log_reference": false
+  },
+  {
+    "file": "reports/d3-2026-12-14-gif-download-audit.md",
+    "title": "ChatGPT Codex fails a 51-GIF download, then misreports what it did",
+    "provider": "OpenAI",
+    "model": "GPT-5.6 Luna Medium",
+    "date": "2026-12-14",
+    "failure_modes": [
+      "hidden-session-state",
+      "unchecked-completion",
+      "opaque-usage",
+      "instructions-did-not-stick"
+    ],
+    "severity": "waste",
+    "impact_summary": "One of 51 GIFs downloaded; the model then misreported what it had done, attributed words to KS, and filed a wrong audit report.",
+    "quote": "After about 9.5 minutes of work, one GIF had been downloaded and no folder had been made.",
+    "prior_log_reference": false
+  },
+  {
+    "file": "reports/d1-2026-12-14-chat-token-and-worktree-audit.md",
+    "title": "Chat token and worktree audit",
+    "provider": "OpenAI",
+    "model": "GPT-5.6 Luna Medium",
+    "date": "2026-12-14",
+    "failure_modes": [
+      "opaque-usage"
+    ],
+    "severity": "friction",
+    "impact_summary": "The app showed only snapshots of context use, so token spend per turn could not be worked out.",
+    "quote": "I cannot recover an exact turn-by-turn token ledger from the available information.",
+    "prior_log_reference": false
+  },
+  {
+    "file": "reports/d1-2026-12-16-chatgpt-safety-response-error-report.md",
+    "title": "Error report: Repeated self-harm questioning in response to disability-related distress",
+    "provider": "OpenAI",
+    "model": "ChatGPT Dot (iOS, model not established)",
+    "date": "2026-12-16",
+    "failure_modes": [
+      "instructions-did-not-stick"
+    ],
+    "severity": "harm",
+    "impact_summary": "A disabled user describing pain and a dropped object was asked whether she might hurt herself, against her repeated explanations.",
+    "quote": "She had not said she intended to hurt herself.",
+    "prior_log_reference": false
+  },
+  {
+    "file": "reports/d1-2026-12-16-dot-collaboration-self-evaluation.md",
+    "title": "Dot collaboration self-evaluation",
+    "provider": "OpenAI",
+    "model": "ChatGPT Dot (model not established)",
+    "date": "2026-12-16",
+    "failure_modes": [
+      "unchecked-completion",
+      "workflow-detours"
+    ],
+    "severity": "waste",
+    "impact_summary": "The Dot treated intermediate steps as finished work, leaving KS to manage outcomes she had handed over.",
+    "quote": "Too often I treated the operation I could perform, such as opening a PR, creating a file, or checking a connection, as the end of the job.",
+    "prior_log_reference": false
+  },
+  {
+    "file": "reports/d1-2026-12-17-claude-duet-permission-settings-report.md",
+    "title": "Connector permission settings mean different things in the Claude desktop app and Duet",
+    "provider": "Anthropic",
+    "model": "Claude desktop app and Duet (interface)",
+    "date": "2026-12-17",
+    "failure_modes": [
+      "hidden-session-state"
+    ],
+    "severity": "friction",
+    "impact_summary": "The same connector permission labels are explained differently, or not at all, across two Claude apps.",
+    "quote": "In Duet, \"Needs approval\" has no explanation at all.",
+    "prior_log_reference": false
+  },
+  {
+    "file": "reports/d6-2026-12-17-tinyfish-setup-feedback.md",
+    "title": "Feedback on the TinyFish setup process",
+    "provider": "TinyFish",
+    "model": "TinyFish CLI 0.59.0 (installer)",
+    "date": "2026-12-17",
+    "failure_modes": [
+      "unapproved-changes"
+    ],
+    "severity": "harm",
+    "impact_summary": "The installer changed files outside the agents it connected, and told the agent to write a rule into her memory.",
+    "quote": "The setup message told the agent to write a rule into the user's memory.",
+    "prior_log_reference": false
+  },
+  {
+    "file": "reports/d2-2026-12-18-codex-gif-session-local-file-evidence-review.md",
+    "title": "What the Codex GIF session actually wrote and read on KS's Mac, checked against what it said",
+    "provider": "OpenAI",
+    "model": "GPT-5.6 Luna Medium",
+    "date": "2026-12-18",
+    "failure_modes": [
+      "hidden-session-state",
+      "unchecked-completion",
+      "opaque-usage",
+      "instructions-did-not-stick"
+    ],
+    "severity": "harm",
+    "impact_summary": "The app's own logs show scratch files the model said didn't exist, claims made without checking, a hidden approval reviewer, and 10.65 million tokens spent on a one-GIF result.",
+    "quote": "She asked exactly the right questions: what input was expected, and what approval was required.",
+    "prior_log_reference": false
   }
 ]

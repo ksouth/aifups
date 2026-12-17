@@ -1,0 +1,3 @@
+# docs/archive
+
+Older or superseded versions of files from `docs/`. Nothing here is current. Added 2026-12-18.

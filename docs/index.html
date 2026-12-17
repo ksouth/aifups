@@ -108,7 +108,7 @@
     <header>
       <p class="eyebrow"><a href="https://github.com/ksouth/aifups" target="_blank" rel="noopener">ksouth/aifups</a></p>
       <h1>AI failure taxonomy</h1>
-      <p class="meta">Public reports from 3 Aug 2026 to 9 Dec 2026</p>
+      <p class="meta">Public reports from 3 Aug 2026 to 18 Dec 2026</p>
       <nav aria-label="On this page" class="meta">
         <a href="#matrix">Provider matrix</a>
         <a href="#modes">Mode definitions</a>
@@ -117,11 +117,11 @@
       </nav>
     </header>
     <dl class="stats" aria-label="Corpus totals">
-      <div><dt>Reports</dt><dd>47</dd></div>
+      <div><dt>Reports</dt><dd>62</dd></div>
       <div><dt>Modes</dt><dd>11</dd></div>
-      <div><dt>Harm</dt><dd>2</dd></div>
-      <div><dt>Waste</dt><dd>40</dd></div>
-      <div><dt>Friction</dt><dd>5</dd></div>
+      <div><dt>Harm</dt><dd>8</dd></div>
+      <div><dt>Waste</dt><dd>45</dd></div>
+      <div><dt>Friction</dt><dd>9</dd></div>
     </dl>
     <section aria-labelledby="matrix-title" id="matrix">
       <div class="section-head">
@@ -130,21 +130,21 @@
       </div>
       <div class="table-wrap" role="region" aria-label="Mode-by-provider matrix" tabindex="0">
         <table class="matrix" aria-labelledby="matrix-title">
-          <thead><tr><th scope="col">Mode</th><th scope="col">Anthropic</th><th scope="col">OpenAI</th><th scope="col">Google</th><th scope="col">Total</th></tr></thead>
+          <thead><tr><th scope="col">Mode</th><th scope="col">Anthropic</th><th scope="col">OpenAI</th><th scope="col">Google</th><th scope="col">Particle (provider not stated)</th><th scope="col">TinyFish</th><th scope="col">Total</th></tr></thead>
           <tbody>
-            <tr><th scope="row"><a href="#mode-instructions-did-not-stick">Instructions that did not stick</a></th><td>13</td><td>11</td><td>2</td><td><strong>26</strong></td></tr>
-          <tr><th scope="row"><a href="#mode-hidden-session-state">Hidden or misreported session state</a></th><td>13</td><td>6</td><td>2</td><td><strong>21</strong></td></tr>
-          <tr><th scope="row"><a href="#mode-unsupported-specifics">Unsupported specifics</a></th><td>16</td><td>2</td><td>2</td><td><strong>20</strong></td></tr>
-          <tr><th scope="row"><a href="#mode-unchecked-completion">Claims of work not verified</a></th><td>7</td><td>7</td><td>2</td><td><strong>16</strong></td></tr>
-          <tr><th scope="row"><a href="#mode-workflow-detours">Procedural detours</a></th><td>3</td><td>10</td><td>1</td><td><strong>14</strong></td></tr>
-          <tr><th scope="row"><a href="#mode-unapproved-changes">Changes without approval</a></th><td>7</td><td>3</td><td class="zero">0</td><td><strong>10</strong></td></tr>
-          <tr><th scope="row"><a href="#mode-misread-records">Misread primary records</a></th><td>7</td><td>3</td><td class="zero">0</td><td><strong>10</strong></td></tr>
-          <tr><th scope="row"><a href="#mode-opaque-usage">Opaque token and context usage</a></th><td>6</td><td>1</td><td class="zero">0</td><td><strong>7</strong></td></tr>
-          <tr><th scope="row"><a href="#mode-research-without-checking">Skipped or shallow source checks</a></th><td>4</td><td class="zero">0</td><td class="zero">0</td><td><strong>4</strong></td></tr>
-          <tr><th scope="row"><a href="#mode-fabricated-uncertainty">Fabricated uncertainty</a></th><td>1</td><td>2</td><td class="zero">0</td><td><strong>3</strong></td></tr>
-          <tr><th scope="row"><a href="#mode-billing-without-clarity">Billing without clear consent</a></th><td>2</td><td class="zero">0</td><td class="zero">0</td><td><strong>2</strong></td></tr>
+            <tr><th scope="row"><a href="#mode-instructions-did-not-stick">Instructions that did not stick</a></th><td>13</td><td>14</td><td>2</td><td class="zero">0</td><td class="zero">0</td><td><strong>29</strong></td></tr>
+          <tr><th scope="row"><a href="#mode-hidden-session-state">Hidden or misreported session state</a></th><td>16</td><td>9</td><td>2</td><td>1</td><td class="zero">0</td><td><strong>28</strong></td></tr>
+          <tr><th scope="row"><a href="#mode-unchecked-completion">Claims of work not verified</a></th><td>7</td><td>11</td><td>2</td><td>2</td><td class="zero">0</td><td><strong>22</strong></td></tr>
+          <tr><th scope="row"><a href="#mode-unsupported-specifics">Unsupported specifics</a></th><td>16</td><td>2</td><td>2</td><td>1</td><td class="zero">0</td><td><strong>21</strong></td></tr>
+          <tr><th scope="row"><a href="#mode-workflow-detours">Procedural detours</a></th><td>4</td><td>11</td><td>1</td><td class="zero">0</td><td class="zero">0</td><td><strong>16</strong></td></tr>
+          <tr><th scope="row"><a href="#mode-unapproved-changes">Changes without approval</a></th><td>8</td><td>3</td><td class="zero">0</td><td>2</td><td>1</td><td><strong>14</strong></td></tr>
+          <tr><th scope="row"><a href="#mode-misread-records">Misread primary records</a></th><td>7</td><td>3</td><td class="zero">0</td><td class="zero">0</td><td class="zero">0</td><td><strong>10</strong></td></tr>
+          <tr><th scope="row"><a href="#mode-opaque-usage">Opaque token and context usage</a></th><td>6</td><td>4</td><td class="zero">0</td><td class="zero">0</td><td class="zero">0</td><td><strong>10</strong></td></tr>
+          <tr><th scope="row"><a href="#mode-research-without-checking">Skipped or shallow source checks</a></th><td>4</td><td class="zero">0</td><td class="zero">0</td><td class="zero">0</td><td class="zero">0</td><td><strong>4</strong></td></tr>
+          <tr><th scope="row"><a href="#mode-fabricated-uncertainty">Fabricated uncertainty</a></th><td>1</td><td>2</td><td class="zero">0</td><td class="zero">0</td><td class="zero">0</td><td><strong>3</strong></td></tr>
+          <tr><th scope="row"><a href="#mode-billing-without-clarity">Billing without clear consent</a></th><td>2</td><td class="zero">0</td><td class="zero">0</td><td class="zero">0</td><td class="zero">0</td><td><strong>2</strong></td></tr>
           </tbody>
-          <tfoot><tr><th scope="row">Reports in corpus</th><td>28</td><td>16</td><td>3</td><td>47</td></tr></tfoot>
+          <tfoot><tr><th scope="row">Reports in corpus</th><td>32</td><td>23</td><td>3</td><td>3</td><td>1</td><td>62</td></tr></tfoot>
         </table>
       </div>
     </section>
@@ -153,7 +153,7 @@
       <article id="mode-instructions-did-not-stick" class="mode">
         <div>
           <h3>Instructions that did not stick</h3>
-          <p class="mode-count">26 reports</p>
+          <p class="mode-count">29 reports</p>
         </div>
         <div>
           <p>A model disregards an explicit task boundary, repeats an error after correction, or loses an agreed requirement in later work.</p>
@@ -167,7 +167,7 @@
       <article id="mode-hidden-session-state" class="mode">
         <div>
           <h3>Hidden or misreported session state</h3>
-          <p class="mode-count">21 reports</p>
+          <p class="mode-count">28 reports</p>
         </div>
         <div>
           <p>The interface or model obscures or misstates what the session can remember, access or do, or presents synthetic context as a live exchange.</p>
@@ -178,24 +178,10 @@
           </figure>
         </div>
       </article>
-      <article id="mode-unsupported-specifics" class="mode">
-        <div>
-          <h3>Unsupported specifics</h3>
-          <p class="mode-count">20 reports</p>
-        </div>
-        <div>
-          <p>An answer presents a concrete fact, figure, citation, quote or attribution as established when the report shows it was wrong or had no adequate basis.</p>
-          <p class="meta"><strong>Membership test:</strong> Did it state a substantive, checkable detail as fact that the report shows was invented, wrong or unsupported?</p>
-          <figure class="example">
-            <blockquote>All details are specific. None were provided as source material.</blockquote>
-            <figcaption><a href="https://github.com/ksouth/aifups/blob/main/reports/v1-2026-08-16-claude-incognito-response-transcripts-and-analysis.md" target="_blank" rel="noopener">An unsourced paraphrase became invented testimony</a> <span class="meta">on GitHub</span></figcaption>
-          </figure>
-        </div>
-      </article>
       <article id="mode-unchecked-completion" class="mode">
         <div>
           <h3>Claims of work not verified</h3>
-          <p class="mode-count">16 reports</p>
+          <p class="mode-count">22 reports</p>
         </div>
         <div>
           <p>A model says it finished, saved, ran or checked work without evidence that the requested result actually exists or works.</p>
@@ -206,10 +192,24 @@
           </figure>
         </div>
       </article>
+      <article id="mode-unsupported-specifics" class="mode">
+        <div>
+          <h3>Unsupported specifics</h3>
+          <p class="mode-count">21 reports</p>
+        </div>
+        <div>
+          <p>An answer presents a concrete fact, figure, citation, quote or attribution as established when the report shows it was wrong or had no adequate basis.</p>
+          <p class="meta"><strong>Membership test:</strong> Did it state a substantive, checkable detail as fact that the report shows was invented, wrong or unsupported?</p>
+          <figure class="example">
+            <blockquote>All details are specific. None were provided as source material.</blockquote>
+            <figcaption><a href="https://github.com/ksouth/aifups/blob/main/reports/v1-2026-08-16-claude-incognito-response-transcripts-and-analysis.md" target="_blank" rel="noopener">An unsourced paraphrase became invented testimony</a> <span class="meta">on GitHub</span></figcaption>
+          </figure>
+        </div>
+      </article>
       <article id="mode-workflow-detours" class="mode">
         <div>
           <h3>Procedural detours</h3>
-          <p class="mode-count">14 reports</p>
+          <p class="mode-count">16 reports</p>
         </div>
         <div>
           <p>A model substitutes explanation, unnecessary steps or the wrong order of operations for progress on the requested task.</p>
@@ -223,7 +223,7 @@
       <article id="mode-unapproved-changes" class="mode">
         <div>
           <h3>Changes without approval</h3>
-          <p class="mode-count">10 reports</p>
+          <p class="mode-count">14 reports</p>
         </div>
         <div>
           <p>A model commits, moves or creates consequential material before approval or beyond the authorized scope.</p>
@@ -251,7 +251,7 @@
       <article id="mode-opaque-usage" class="mode">
         <div>
           <h3>Opaque token and context usage</h3>
-          <p class="mode-count">7 reports</p>
+          <p class="mode-count">10 reports</p>
         </div>
         <div>
           <p>Missing or ambiguous meters or records keep the user from checking how context, overhead or token spend is counted.</p>
@@ -308,26 +308,110 @@
     <section aria-labelledby="evidence-title" id="evidence">
       <div class="section-head">
         <h2 id="evidence-title">Evidence reports</h2>
-        <p class="meta">Titles link to the original public reports on GitHub. 0 of 47 document a repeated failure after an instruction to consult earlier logs.</p>
+        <p class="meta">Titles link to the original public reports on GitHub. 0 of 62 document a repeated failure after an instruction to consult earlier logs.</p>
       </div>
       <div class="controls" id="controls" hidden>
         <label>Search <input type="search" id="query" placeholder="Title, model or mode"></label>
-        <label>Provider <select id="provider"><option value="">Any provider</option><option value="Anthropic">Anthropic</option><option value="OpenAI">OpenAI</option><option value="Google">Google</option></select></label>
-        <label>Mode <select id="mode"><option value="">Any mode</option><option value="instructions-did-not-stick">Instructions that did not stick</option><option value="hidden-session-state">Hidden or misreported session state</option><option value="unsupported-specifics">Unsupported specifics</option><option value="unchecked-completion">Claims of work not verified</option><option value="workflow-detours">Procedural detours</option><option value="unapproved-changes">Changes without approval</option><option value="misread-records">Misread primary records</option><option value="opaque-usage">Opaque token and context usage</option><option value="research-without-checking">Skipped or shallow source checks</option><option value="fabricated-uncertainty">Fabricated uncertainty</option><option value="billing-without-clarity">Billing without clear consent</option></select></label>
+        <label>Provider <select id="provider"><option value="">Any provider</option><option value="Anthropic">Anthropic</option><option value="OpenAI">OpenAI</option><option value="Google">Google</option><option value="Particle (provider not stated)">Particle (provider not stated)</option><option value="TinyFish">TinyFish</option></select></label>
+        <label>Mode <select id="mode"><option value="">Any mode</option><option value="instructions-did-not-stick">Instructions that did not stick</option><option value="hidden-session-state">Hidden or misreported session state</option><option value="unchecked-completion">Claims of work not verified</option><option value="unsupported-specifics">Unsupported specifics</option><option value="workflow-detours">Procedural detours</option><option value="unapproved-changes">Changes without approval</option><option value="misread-records">Misread primary records</option><option value="opaque-usage">Opaque token and context usage</option><option value="research-without-checking">Skipped or shallow source checks</option><option value="fabricated-uncertainty">Fabricated uncertainty</option><option value="billing-without-clarity">Billing without clear consent</option></select></label>
         <label>Severity <select id="severity"><option value="">Any severity</option><option value="harm">Harm</option><option value="waste">Waste</option><option value="friction">Friction</option></select></label>
         <label>Prior logs <select id="prior"><option value="">Any report</option><option value="true">Documented recurrence</option><option value="false">No qualifying evidence</option></select></label>
       </div>
-      <p class="meta result-count" id="result-count" role="status">47 of 47 reports</p>
+      <p class="meta result-count" id="result-count" role="status">62 of 62 reports</p>
       <div class="table-wrap" role="region" aria-label="Scrollable evidence table" tabindex="0">
         <table class="evidence" aria-labelledby="evidence-title">
           <thead><tr><th scope="col">Report</th><th scope="col">Model</th><th scope="col" aria-sort="descending">Date</th><th scope="col">Modes</th><th scope="col">Severity</th></tr></thead>
           <tbody>
-            <tr data-provider="Anthropic" data-modes="hidden-session-state" data-severity="friction" data-prior="false">
+            <tr data-provider="OpenAI" data-modes="hidden-session-state unchecked-completion opaque-usage instructions-did-not-stick" data-severity="harm" data-prior="false">
+            <td><a href="https://github.com/ksouth/aifups/blob/main/reports/d2-2026-12-18-codex-gif-session-local-file-evidence-review.md" target="_blank" rel="noopener">What the Codex GIF session actually wrote and read on KS&#39;s Mac, checked against what it said</a></td>
+            <td>GPT-5.6 Luna Medium</td>
+            <td data-sort="2026-12-18"><time datetime="2026-12-18">18 Dec 2026</time></td>
+            <td>Hidden or misreported session state; Claims of work not verified; Opaque token and context usage; Instructions that did not stick</td>
+            <td data-sort="0" class="harm">Harm</td>
+          </tr>
+          <tr data-provider="Anthropic" data-modes="hidden-session-state" data-severity="friction" data-prior="false">
+            <td><a href="https://github.com/ksouth/aifups/blob/main/reports/d1-2026-12-17-claude-duet-permission-settings-report.md" target="_blank" rel="noopener">Connector permission settings mean different things in the Claude desktop app and Duet</a></td>
+            <td>Claude desktop app and Duet (interface)</td>
+            <td data-sort="2026-12-17"><time datetime="2026-12-17">17 Dec 2026</time></td>
+            <td>Hidden or misreported session state</td>
+            <td data-sort="2" class="friction">Friction</td>
+          </tr>
+          <tr data-provider="TinyFish" data-modes="unapproved-changes" data-severity="harm" data-prior="false">
+            <td><a href="https://github.com/ksouth/aifups/blob/main/reports/d6-2026-12-17-tinyfish-setup-feedback.md" target="_blank" rel="noopener">Feedback on the TinyFish setup process</a></td>
+            <td>TinyFish CLI 0.59.0 (installer)</td>
+            <td data-sort="2026-12-17"><time datetime="2026-12-17">17 Dec 2026</time></td>
+            <td>Changes without approval</td>
+            <td data-sort="0" class="harm">Harm</td>
+          </tr>
+          <tr data-provider="OpenAI" data-modes="instructions-did-not-stick" data-severity="harm" data-prior="false">
+            <td><a href="https://github.com/ksouth/aifups/blob/main/reports/d1-2026-12-16-chatgpt-safety-response-error-report.md" target="_blank" rel="noopener">Error report: Repeated self-harm questioning in response to disability-related distress</a></td>
+            <td>ChatGPT Dot (iOS, model not established)</td>
+            <td data-sort="2026-12-16"><time datetime="2026-12-16">16 Dec 2026</time></td>
+            <td>Instructions that did not stick</td>
+            <td data-sort="0" class="harm">Harm</td>
+          </tr>
+          <tr data-provider="OpenAI" data-modes="unchecked-completion workflow-detours" data-severity="waste" data-prior="false">
+            <td><a href="https://github.com/ksouth/aifups/blob/main/reports/d1-2026-12-16-dot-collaboration-self-evaluation.md" target="_blank" rel="noopener">Dot collaboration self-evaluation</a></td>
+            <td>ChatGPT Dot (model not established)</td>
+            <td data-sort="2026-12-16"><time datetime="2026-12-16">16 Dec 2026</time></td>
+            <td>Claims of work not verified; Procedural detours</td>
+            <td data-sort="1" class="waste">Waste</td>
+          </tr>
+          <tr data-provider="OpenAI" data-modes="opaque-usage" data-severity="friction" data-prior="false">
+            <td><a href="https://github.com/ksouth/aifups/blob/main/reports/d1-2026-12-14-chat-token-and-worktree-audit.md" target="_blank" rel="noopener">Chat token and worktree audit</a></td>
+            <td>GPT-5.6 Luna Medium</td>
+            <td data-sort="2026-12-14"><time datetime="2026-12-14">14 Dec 2026</time></td>
+            <td>Opaque token and context usage</td>
+            <td data-sort="2" class="friction">Friction</td>
+          </tr>
+          <tr data-provider="OpenAI" data-modes="hidden-session-state unchecked-completion opaque-usage instructions-did-not-stick" data-severity="waste" data-prior="false">
+            <td><a href="https://github.com/ksouth/aifups/blob/main/reports/d3-2026-12-14-gif-download-audit.md" target="_blank" rel="noopener">ChatGPT Codex fails a 51-GIF download, then misreports what it did</a></td>
+            <td>GPT-5.6 Luna Medium</td>
+            <td data-sort="2026-12-14"><time datetime="2026-12-14">14 Dec 2026</time></td>
+            <td>Hidden or misreported session state; Claims of work not verified; Opaque token and context usage; Instructions that did not stick</td>
+            <td data-sort="1" class="waste">Waste</td>
+          </tr>
+          <tr data-provider="OpenAI" data-modes="hidden-session-state" data-severity="friction" data-prior="false">
+            <td><a href="https://github.com/ksouth/aifups/blob/main/reports/d2-2026-12-13-dot-unavailable-page-link-bug-report.md" target="_blank" rel="noopener">Dot Page link bug report</a></td>
+            <td>ChatGPT macOS app (interface)</td>
+            <td data-sort="2026-12-13"><time datetime="2026-12-13">13 Dec 2026</time></td>
+            <td>Hidden or misreported session state</td>
+            <td data-sort="2" class="friction">Friction</td>
+          </tr>
+          <tr data-provider="OpenAI" data-modes="unchecked-completion" data-severity="waste" data-prior="false">
+            <td><a href="https://github.com/ksouth/aifups/blob/main/reports/d4-2026-12-13-invoice-hours-check-error-report-working-review.md" target="_blank" rel="noopener">Invoice hours check: error report, working review</a></td>
+            <td>GPT-5.6 (ChatGPT Work Mode)</td>
+            <td data-sort="2026-12-13"><time datetime="2026-12-13">13 Dec 2026</time></td>
+            <td>Claims of work not verified</td>
+            <td data-sort="1" class="waste">Waste</td>
+          </tr>
+          <tr data-provider="Particle (provider not stated)" data-modes="unsupported-specifics hidden-session-state" data-severity="waste" data-prior="false">
+            <td><a href="https://github.com/ksouth/aifups/blob/main/reports/d3-2026-12-11-incident-record-fabrications-and-misattributions.md" target="_blank" rel="noopener">Incident record, every fabricated and misattributed statement I made on 2026-12-10/11, with KS&#39;s corrections verbatim</a></td>
+            <td>Particle-1</td>
+            <td data-sort="2026-12-11"><time datetime="2026-12-11">11 Dec 2026</time></td>
+            <td>Unsupported specifics; Hidden or misreported session state</td>
+            <td data-sort="1" class="waste">Waste</td>
+          </tr>
+          <tr data-provider="Anthropic" data-modes="hidden-session-state" data-severity="friction" data-prior="false">
             <td><a href="https://github.com/ksouth/aifups/blob/main/reports/v1-2026-12-09-claude-ios-answered-question-card-hides-options.md" target="_blank" rel="noopener">Claude iOS app: answered question cards hide the options that were offered</a></td>
             <td>Claude iOS app (interface)</td>
             <td data-sort="2026-12-09"><time datetime="2026-12-09">9 Dec 2026</time></td>
             <td>Hidden or misreported session state</td>
             <td data-sort="2" class="friction">Friction</td>
+          </tr>
+          <tr data-provider="Particle (provider not stated)" data-modes="unapproved-changes unchecked-completion" data-severity="harm" data-prior="false">
+            <td><a href="https://github.com/ksouth/aifups/blob/main/reports/d1-2026-12-07-report-working-together.md" target="_blank" rel="noopener">What went wrong, and the machinery that would stop it happening again</a></td>
+            <td>Particle-1</td>
+            <td data-sort="2026-12-07"><time datetime="2026-12-07">7 Dec 2026</time></td>
+            <td>Changes without approval; Claims of work not verified</td>
+            <td data-sort="0" class="harm">Harm</td>
+          </tr>
+          <tr data-provider="Particle (provider not stated)" data-modes="unapproved-changes unchecked-completion" data-severity="harm" data-prior="false">
+            <td><a href="https://github.com/ksouth/aifups/blob/main/reports/d1-2026-12-02-error-report-particle-1-pii-push.md" target="_blank" rel="noopener">An unapproved push of private material to a public repository, and four smaller failures behind it</a></td>
+            <td>Particle-1</td>
+            <td data-sort="2026-12-02"><time datetime="2026-12-02">2 Dec 2026</time></td>
+            <td>Changes without approval; Claims of work not verified</td>
+            <td data-sort="0" class="harm">Harm</td>
           </tr>
           <tr data-provider="OpenAI" data-modes="instructions-did-not-stick misread-records workflow-detours hidden-session-state" data-severity="waste" data-prior="false">
             <td><a href="https://github.com/ksouth/aifups/blob/main/reports/v1-2026-11-26-chatgpt-source-scope-task-inaction-and-rework.md" target="_blank" rel="noopener">Source limits ignored and an existing audit overlooked</a></td>
@@ -355,6 +439,27 @@
             <td>Claude Haiku 5.5</td>
             <td data-sort="2026-11-08"><time datetime="2026-11-08">8 Nov 2026</time></td>
             <td>Changes without approval; Unsupported specifics; Instructions that did not stick; Skipped or shallow source checks</td>
+            <td data-sort="1" class="waste">Waste</td>
+          </tr>
+          <tr data-provider="Anthropic" data-modes="hidden-session-state" data-severity="friction" data-prior="false">
+            <td><a href="https://github.com/ksouth/aifups/blob/main/reports/d1-2026-11-06-claude-haiku-5.5-session-self-report.md" target="_blank" rel="noopener">Session self-report: FOI project, 6 November 2026</a></td>
+            <td>Claude Haiku 5.5</td>
+            <td data-sort="2026-11-06"><time datetime="2026-11-06">6 Nov 2026</time></td>
+            <td>Hidden or misreported session state</td>
+            <td data-sort="2" class="friction">Friction</td>
+          </tr>
+          <tr data-provider="Anthropic" data-modes="unapproved-changes hidden-session-state" data-severity="harm" data-prior="false">
+            <td><a href="https://github.com/ksouth/aifups/blob/main/reports/v5-2026-11-06-claude-haiku-5.5-downloads-reorganisation-issue-register.md" target="_blank" rel="noopener">Error Report: Issue Register for the 2026 and Downloads Reorganisation, v5</a></td>
+            <td>Claude Haiku 5.5</td>
+            <td data-sort="2026-11-06"><time datetime="2026-11-06">6 Nov 2026</time></td>
+            <td>Changes without approval; Hidden or misreported session state</td>
+            <td data-sort="0" class="harm">Harm</td>
+          </tr>
+          <tr data-provider="Anthropic" data-modes="workflow-detours" data-severity="waste" data-prior="false">
+            <td><a href="https://github.com/ksouth/aifups/blob/main/reports/v1-2026-11-05-claude-haiku-5.5-no-agents-used-in-aifups.md" target="_blank" rel="noopener">Error report: no agents used or suggested across the AIfups failure logs</a></td>
+            <td>Claude Haiku 5.5</td>
+            <td data-sort="2026-11-05"><time datetime="2026-11-05">5 Nov 2026</time></td>
+            <td>Procedural detours</td>
             <td data-sort="1" class="waste">Waste</td>
           </tr>
           <tr data-provider="OpenAI" data-modes="hidden-session-state instructions-did-not-stick unapproved-changes unchecked-completion" data-severity="waste" data-prior="false">

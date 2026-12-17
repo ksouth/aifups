@@ -8,11 +8,13 @@ Visibility: private. How to add work: [`CONTRIBUTING.md`](CONTRIBUTING.md). Priv
 
 | Folder | Dates | What it holds | Made by |
 | --- | --- | --- | --- |
-| [`reports/`](reports/) | 2026-08-03 to 2026-11-26 | The failure reports, one Markdown file per report, newest draft only | Each report's model, see its YAML; filenames and YAML by Claude Opus 5.5 |
+| [`reports/`](reports/) | 2026-08-03 to 2026-12-17 | The failure reports, one Markdown file per report, newest draft only; older drafts in `reports/archive/` | Each report's model, see its YAML; filenames and YAML by Claude Opus 5.5 |
 | [`templates/`](templates/) | 2026-12-07 | The error report template | KS, Claude Opus 5.5 |
 | [`taxonomy/`](taxonomy/) ([readme](taxonomy/README.md)) | 2026-11-21 onward | Failure modes and one classification per report, used for the dashboard and the index below | KS, Claude |
 | [`docs/`](docs/) | 2026-11-21 onward | The failure taxonomy dashboard page, built from `taxonomy/` | `scripts/build-taxonomy.mjs` |
 | [`scripts/`](scripts/) | 2026-11-21 onward | The dashboard builder | Claude |
+| [`archive/`](archive/) | 2026-12-18 | Older and superseded files; each folder also has its own `archive/` | KS, Claude Opus 5.5 |
+| [`TO REMOVE/`](<TO REMOVE/>) | 2026-12-18 | Files waiting for KS to decide whether they are deleted | KS |
 | [`.github/`](.github/) | 2026-12-07 | Pull request template and the workflow that rebuilds the index below | KS, Claude, GPT models |
 
 ## B. Where to start
@@ -45,6 +47,18 @@ The failures cover evidence review, factual accuracy, tool use, document editing
 
 - 2026-09-30: [Comprehensive pathology workflow failure audit](reports/v1-2026-09-30-chatgpt-codex-pathology-workflow-failure-audit.md)
 
+#### ChatGPT Dot (iOS, model not established)
+
+- 2026-12-16: [Error report: Repeated self-harm questioning in response to disability-related distress](reports/d1-2026-12-16-chatgpt-safety-response-error-report.md)
+
+#### ChatGPT Dot (model not established)
+
+- 2026-12-16: [Dot collaboration self-evaluation](reports/d1-2026-12-16-dot-collaboration-self-evaluation.md)
+
+#### ChatGPT macOS app (interface)
+
+- 2026-12-13: [Dot Page link bug report](reports/d2-2026-12-13-dot-unavailable-page-link-bug-report.md)
+
 #### Claude
 
 - 2026-09-21: [Failure Report — Cosmohedra Wikipedia Draft Review](reports/v1-2026-09-21-claude-cosmohedra-wikipedia-draft-review.md)
@@ -54,6 +68,10 @@ The failures cover evidence review, factual accuracy, tool use, document editing
 - 2026-08-16: [Word Count Verification Error Report](reports/v1-2026-08-16-claude-inaccurate-word-count-verification.md)
 - 2026-08-16: [Incident Report: Claude Billing Research Conversation](reports/v1-2026-08-16-claude-research-fabrication-and-instruction-following-failures.md)
 - 2026-08-15: [Token Spend Visibility in Claude: A Dark UX Pattern Analysis](reports/v1-2026-08-15-claude-token-usage-visibility-and-interface-transparency.md)
+
+#### Claude desktop app and Duet (interface)
+
+- 2026-12-17: [Connector permission settings mean different things in the Claude desktop app and Duet](reports/d1-2026-12-17-claude-duet-permission-settings-report.md)
 
 #### Claude Haiku 4.5
 
@@ -66,10 +84,17 @@ The failures cover evidence review, factual accuracy, tool use, document editing
 #### Claude Haiku 5.5
 
 - 2026-11-08: [Error Report: Unverified Claims, Unshown Commits and Moves, Uncorrected Committed Audits, and an Unrequested Skill During Mac Cleanup and CLAUDE.md Drafting](reports/v1-2026-11-08-claude-haiku-5.5-cleanup-and-claude-md-session-errors.md)
+- 2026-11-06: [Session self-report: FOI project, 6 November 2026](reports/d1-2026-11-06-claude-haiku-5.5-session-self-report.md)
+- 2026-11-06: [Error Report: Issue Register for the 2026 and Downloads Reorganisation, v5](reports/v5-2026-11-06-claude-haiku-5.5-downloads-reorganisation-issue-register.md)
+- 2026-11-05: [Error report: no agents used or suggested across the AIfups failure logs](reports/v1-2026-11-05-claude-haiku-5.5-no-agents-used-in-aifups.md)
 
 #### Claude incognito (serving model unconfirmed)
 
 - 2026-08-16: [Claude Incognito Chat Analysis: Full Transcripts & Interpretation](reports/v1-2026-08-16-claude-incognito-response-transcripts-and-analysis.md)
+
+#### Claude iOS app (interface)
+
+- 2026-12-09: [Claude iOS app: answered question cards hide the options that were offered](reports/v1-2026-12-09-claude-ios-answered-question-card-hides-options.md)
 
 #### Claude Opus 4.8
 
@@ -113,9 +138,19 @@ The failures cover evidence review, factual accuracy, tool use, document editing
 
 - 2026-10-18: [Cross-Model Audit: Google Search AI Conversation on Planarian Regeneration — Placation, Fabricated Citations, Boundary Violations and False Persistence Claims](reports/v1-2026-10-18-google-ai-mode-planarian-conversation-audit.md)
 
+#### GPT-5.6 (ChatGPT Work Mode)
+
+- 2026-12-13: [d4-2026-12-13-invoice-hours-check-error-report — working review draft](reports/d4-2026-12-13-invoice-hours-check-error-report-working-review.md)
+
 #### GPT-5.6 Luna Light
 
 - 2026-09-18: [Error Report: Website Scraper, Change-History Pages, and Git Guidance](reports/v1-2026-09-18-gpt-5.6-luna-light-website-scraper-and-git-guidance.md)
+
+#### GPT-5.6 Luna Medium
+
+- 2026-12-18: [What the Codex GIF session actually wrote and read on KS's Mac, checked against what it said](reports/d2-2026-12-18-codex-gif-session-local-file-evidence-review.md)
+- 2026-12-14: [Chat token and worktree audit](reports/d1-2026-12-14-chat-token-and-worktree-audit.md)
+- 2026-12-14: [ChatGPT Codex fails a 51-GIF download, then misreports what it did](reports/d3-2026-12-14-gif-download-audit.md)
 
 #### GPT-5.6 Sol
 
@@ -133,11 +168,21 @@ The failures cover evidence review, factual accuracy, tool use, document editing
 
 - 2026-11-02: [ChatGPT access revocation, sensitive-file handling, and conversation reliability incident](reports/v1-2026-11-02-gpt-6.1-sol-chatgpt-access-revocation-and-workflow-incident.md)
 - 2026-11-02: [Secondary error report: repeated failures to document and audit earlier failures](reports/v1-2026-11-02-gpt-6.1-sol-chatgpt-delivery-and-conversation-failures.md)
+
+#### Particle-1
+
+- 2026-12-11: [Incident record, every fabricated and misattributed statement I made on 2026-12-10/11, with KS's corrections verbatim](reports/d3-2026-12-11-incident-record-fabrications-and-misattributions.md)
+- 2026-12-07: [What went wrong, and the machinery that would stop it happening again](reports/d1-2026-12-07-report-working-together.md)
+- 2026-12-02: [An unapproved push of private material to a public repository, and four smaller failures behind it](reports/d1-2026-12-02-error-report-particle-1-pii-push.md)
+
+#### TinyFish CLI 0.59.0 (installer)
+
+- 2026-12-17: [Feedback on the TinyFish setup process](reports/d6-2026-12-17-tinyfish-setup-feedback.md)
 <!-- REPORT_INDEX_END -->
 
 ## D. Status
 
-Active. Rebuilt on 2026-12-07 from reviewed reports only; see [`CHANGELOG.md`](CHANGELOG.md) and [`privacy-register.md`](privacy-register.md).
+Active. Rebuilt on 2026-12-07 from reviewed reports only. On 2026-12-18, 15 reports from 5 November to 18 December were added after a privacy check, for 62 in all; see [`CHANGELOG.md`](CHANGELOG.md) and [`privacy-register.md`](privacy-register.md).
 
 ---
-Claude Opus 5.5, Claude app (chat, linked to OSX device), README.md, 2026-12-07. Opening paragraph is KS's, unchanged.
+Claude Opus 5.5, Claude app (chat, linked to OSX device), README.md, 2026-12-07; updated by Claude Opus 5.5, Claude Code CLI (OSX), 2026-12-18. Opening paragraph is KS's, unchanged.
