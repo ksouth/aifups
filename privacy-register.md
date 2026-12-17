@@ -44,7 +44,7 @@ One entry per batch of files. Each entry says what was checked, what kind of thi
 
 ## C. Still open
 
-10. The old `ksouth/aifups` on GitHub still holds the 2 December commit with private material. KS plans to delete it and start a fresh repository before this one is pushed.
+10. The old `ksouth/aifups` on GitHub, which held the 2 December commit with private material, was deleted on 18 December 2026. This repository was then pushed as a new repository with fresh history, and made public the same day at KS's request.
 11. `ksouth/aifups-archive` on GitHub is private and was made before the clean-up. It has not been checked and may hold private material.
 12. `~/TO-UPLOAD-aifups-2026-12-02` (313 files) and two Claude Docs have not been reviewed. Nothing from them is in the repo.
 

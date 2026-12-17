@@ -3,7 +3,7 @@ name: d2-2026-12-18-codex-gif-session-local-file-evidence-review
 title: "What the Codex GIF session actually wrote and read on KS's Mac, checked against what it said"
 type: evidence review, failure report, Markdown, .md
 version: d2
-status: draft, for KS's review
+status: published 18 December 2026 at KS's request
 description: "A companion to d3-2026-12-14-gif-download-audit. Uses the Codex app's own session log and KS's file-change lists to set every file the model created, every folder it searched, and every write the app made, against the model's statements, with times."
 contributors: "@ksouth, human, requester and evidence gatherer (she collected the file lists and copied the Codex data folder); GPT-5.6 Luna (medium) until 04:09 on 14 December, then GPT-6 Luna (medium), in ChatGPT Codex Desktop, AI, the models under review; codex-auto-review, the app's hidden approval reviewer; Claude Opus 5.5 (claude-opus-5-5), Claude Code CLI on macOS, AI, wrote this review at KS's request"
 created: 2026-12-18
@@ -102,9 +102,9 @@ authorship_note: "Claude Opus 5.5 read the files listed in Sources, read-only, o
 ## D. What the app wrote that nobody mentioned
 
 13. KS's file list (`chatgpt_codex_log.csv`, 156 entries, 22:57:31 on 13 December to 01:06:46 on 14 December) also shows writes the **app** made. These are not the model's commands, but she was never told about them:
-   - **Memory writing (22:57 to 23:27).** The app wrote summaries of **10 of her earlier sessions** into its memory folders, then updated its memory files and databases. The topics included a refund complaint, a legal setup, and an aifups incident audit. Her Codex settings have `generate_memories = true`, so this is the memory feature running, but nothing in the conversation said so.
+   - **Memory writing (22:57 to 23:27).** The app wrote summaries of **10 of her earlier sessions** into its memory folders, then updated its memory files and databases. The topics covered a range of her other work. Her Codex settings have `generate_memories = true`, so this is the memory feature running, but nothing in the conversation said so.
    - **Session logs and databases** (`~/.codex/sessions/`, `state_5.sqlite`, `logs_2.sqlite`, `thread_history_1.sqlite`), written throughout.
-   - **Supermemory credentials file** (`~/.codex/supermemory/credentials.json`, 00:16:16). Most likely the Supermemory connector refreshing its sign-in. The model ran no command then. The cause isn't shown.
+   - **An app sign-in file** (00:16:16). Most likely the Supermemory connector refreshing its sign-in. The model ran no command then. The cause isn't shown.
    - **Five hidden temporary files** named `.com.openai.codex.*` in the system temp folder (00:27 and 00:41).
 
 14. **The browser-control connections.** The open-files list (`chatgpt_codex_live_open.txt`, 06:18 on 14 December) shows the app holding 45 browser-control connections open (`/tmp/codex-browser-use/…sock`). The app's own log database (`logs_2.sqlite`, 12,585 entries from 5 to 14 December) never names these connections, so the log can't tie them to sessions. What the files themselves show, checked on 18 December:
@@ -121,7 +121,6 @@ authorship_note: "Claude Opus 5.5 read the files listed in Sources, read-only, o
    - the token audit (03:52) was also GPT-5.6 Luna;
    - both "transcripts" (06:00 and 06:13) and every answer about the signature, the appended file, and AGENTS.md (06:36 to 06:49) came from **GPT-6 Luna**. That includes the 06:41 answer "The signature is wrong", which said the app showed GPT-5.6 Luna Medium, while GPT-6 Luna was answering.
    - d1 of this review wrongly said every turn was GPT-5.6 Luna. That was Claude's error: the check cut the list short after nine turns.
-   - **KS, did you change the model at about 04:09?** The log records the switch but not who made it.
 
 16. **AGENTS.md (d3, paragraph 36):** it was loaded at the start (paragraph 11 above).
 
@@ -136,7 +135,7 @@ authorship_note: "Claude Opus 5.5 read the files listed in Sources, read-only, o
 
 ## F. Privacy and safety notes for KS
 
-20. **A copied app folder on KS's computer contains live sign-in files** for Codex and Supermemory. Claude didn't open them. Anyone who got a copy of that folder could use them to act as KS in those services, so it should never be shared, uploaded, or put in a repo. The originals stay where the apps keep them.
+20. [Removed from the public copy: a note about app sign-in files.]
 
 21. The session log also holds your full tab list, your email address, and the text of other conversations. Quote it only in cleaned form.
 
@@ -217,6 +216,8 @@ All read-only, 18 December 2026:
 - `d3-2026-12-14-gif-download-audit.md` in `~/code-local/aifups-new/reports/`.
 
 ## Changelog
+
+- **d2, privacy edit (18 December 2026), Claude Opus 5.5:** after a review by KS's audit agent, and with her approval: the remaining sign-in file path is removed, paragraph 20 is reduced to a note, the topics of her other sessions are no longer listed, a working question to KS is removed, and the status now says published. Claude had missed the remaining path in the earlier public edit.
 
 - **d2, public edit (18 December 2026), Claude Opus 5.5:** at KS's request, paragraph 20 no longer names the copied folder or the sign-in files, and source paths name it only as "KS's copy of the Codex folder".
 - **d2 (18 December 2026), Claude Opus 5.5, later the same day:** added KS's two MRTR questions, quoted in full, to paragraph 33, and new paragraph 34; added KS's tab export and her count to paragraph 18.
