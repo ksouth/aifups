@@ -136,7 +136,7 @@ authorship_note: "Claude Opus 5.5 read the files listed in Sources, read-only, o
 
 ## F. Privacy and safety notes for KS
 
-20. **The copied folder `~/hahahahah` contains live sign-in files**: `auth.json` (the Codex sign-in) and `supermemory/credentials.json`. I didn't open them. Anyone who gets a copy of that folder could use them to act as you in those services. It shouldn't go to anyone, or into any repo or upload. You could keep the folder in an encrypted place, or delete just those two files from the copy; the originals in `~/.codex` keep you signed in. Your call.
+20. **A copied app folder on KS's computer contains live sign-in files** for Codex and Supermemory. Claude didn't open them. Anyone who got a copy of that folder could use them to act as KS in those services, so it should never be shared, uploaded, or put in a repo. The originals stay where the apps keep them.
 
 21. The session log also holds your full tab list, your email address, and the text of other conversations. Quote it only in cleaned form.
 
@@ -204,11 +204,11 @@ authorship_note: "Claude Opus 5.5 read the files listed in Sources, read-only, o
 ## Sources
 
 All read-only, 18 December 2026:
-- `~/hahahahah/sessions/2026/12/13/rollout-2026-12-13T22-57-31-….jsonl`: the Codex session log (642 events, 26 commands, 14 browser calls). The ID is shortened here.
-- `~/hahahahah/config.toml`, for the memory and Supermemory settings, and `~/hahahahah/AGENTS.md`.
-- `~/hahahahah/sessions/2026/12/13/rollout-2026-12-13T22-58-53-….jsonl`: the hidden reviewer's log (12 approvals).
-- All 15 session logs in `~/hahahahah/sessions/`, for token totals only.
-- `~/hahahahah/logs_2.sqlite`, opened read-only: 12,585 app log entries, 5 to 14 December.
+- `[KS's copy of the Codex folder]/sessions/2026/12/13/rollout-2026-12-13T22-57-31-….jsonl`: the Codex session log (642 events, 26 commands, 14 browser calls). The ID is shortened here.
+- `[KS's copy of the Codex folder]/config.toml`, for the memory and Supermemory settings, and `[KS's copy of the Codex folder]/AGENTS.md`.
+- `[KS's copy of the Codex folder]/sessions/2026/12/13/rollout-2026-12-13T22-58-53-….jsonl`: the hidden reviewer's log (12 approvals).
+- All 15 session logs in `[KS's copy of the Codex folder]/sessions/`, for token totals only.
+- `[KS's copy of the Codex folder]/logs_2.sqlite`, opened read-only: 12,585 app log entries, 5 to 14 December.
 - `~/code-local/chrome-tab-recovery-20261212-014254-ibi9aeej-dedupe.csv`: KS's own tab export, 12 December, counted only.
 - `/tmp/codex-browser-use/`: creation dates of the connection files, and the list of running Codex processes, 18 December.
 - `~/Downloads/chatgpt_codex_log.csv` (156 entries) and `~/Desktop/chatgpt_codex_log.csv`, the same list with different quoting.
@@ -218,6 +218,7 @@ All read-only, 18 December 2026:
 
 ## Changelog
 
+- **d2, public edit (18 December 2026), Claude Opus 5.5:** at KS's request, paragraph 20 no longer names the copied folder or the sign-in files, and source paths name it only as "KS's copy of the Codex folder".
 - **d2 (18 December 2026), Claude Opus 5.5, later the same day:** added KS's two MRTR questions, quoted in full, to paragraph 33, and new paragraph 34; added KS's tab export and her count to paragraph 18.
 - **d2 (18 December 2026), Claude Opus 5.5:** added section G (usage and spend) and section H (the hidden reviewer and the likely cause of the failure); rewrote paragraph 14 with the connection-file dates; recorded KS's confirmation in paragraphs 12 and 17; added a KS row at 23:06:58 and the model switch at 04:09 to the table. **Corrected Claude's own error in paragraph 15:** d1 said every turn ran on GPT-5.6 Luna, but the check had cut the list short, and the session switched to GPT-6 Luna at 04:09.
 - **d1 (18 December 2026), Claude Opus 5.5:** first draft.

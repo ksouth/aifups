@@ -2,7 +2,7 @@
 
 Reports AI LLMs are forced to generate whenever they fuck up. Frontier failures from (mostly) ChatGPT, Claude, and others as they arise. Errors of our new era. Will they ever learn? At what cost to us? I can't believe I pay money for this shit.
 
-Visibility: private. How to add work: [`CONTRIBUTING.md`](CONTRIBUTING.md). Privacy rules: [`PRIVACY.md`](PRIVACY.md). This repo's privacy record: [`privacy-register.md`](privacy-register.md). Every file: [`FILES.md`](FILES.md). What changed when: [`CHANGELOG.md`](CHANGELOG.md).
+Visibility: public. How to add work: [`CONTRIBUTING.md`](CONTRIBUTING.md). Privacy rules: [`PRIVACY.md`](PRIVACY.md). This repo's privacy record: [`privacy-register.md`](privacy-register.md). Every file: [`FILES.md`](FILES.md). What changed when: [`CHANGELOG.md`](CHANGELOG.md).
 
 ## A. Folders, newest first
 
