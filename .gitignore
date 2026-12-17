@@ -1,0 +1,8 @@
+# Private material is kept outside this repo. These patterns are a second guard.
+PRIVATE/
+*PRIVATE*/
+*-private/
+*private to review*/
+_claude-working*/
+.DS_Store
+*.tgz

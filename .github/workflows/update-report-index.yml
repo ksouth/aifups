@@ -1,0 +1,41 @@
+# name: update-report-index.yml
+# What it does: rebuilds the report index in README.md from taxonomy/reports.json
+# whenever reports or taxonomy data change on main. Updated 2026-12-07 by Claude Opus 5.5
+# for the new filenames and YAML standard: the index now reads each report's model from
+# taxonomy/reports.json instead of guessing it from the filename. Visibility: public.
+name: Update report index
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "reports/**"
+      - "taxonomy/**"
+      - "scripts/build-index.py"
+      - ".github/workflows/update-report-index.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-readme:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Rebuild report links in README
+        run: python3 scripts/build-index.py
+
+      - name: Commit README if changed
+        run: |
+          if git diff --quiet -- README.md; then
+            echo "README report index is already current."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git commit -m "Update README report index"
+          git push
