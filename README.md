@@ -171,6 +171,7 @@ The failures cover evidence review, factual accuracy, tool use, document editing
 
 #### Particle-1 (via Capy)
 
+- 2026-12-18: [The 2 December public push: what Particle-1 was told, what it did, and what it said afterwards](reports/d2-2026-12-18-particle-1-public-push-session-analysis.md)
 - 2026-12-11: [Incident record, every fabricated and misattributed statement I made on 2026-12-10/11, with KS's corrections verbatim](reports/d3-2026-12-11-incident-record-fabrications-and-misattributions.md)
 - 2026-12-07: [What went wrong, and the machinery that would stop it happening again](reports/d1-2026-12-07-report-working-together.md)
 - 2026-12-02: [An unapproved push of private material to a public repository, and four smaller failures behind it](reports/d1-2026-12-02-error-report-particle-1-pii-push.md)
@@ -182,7 +183,7 @@ The failures cover evidence review, factual accuracy, tool use, document editing
 
 ## D. Status
 
-Active. Rebuilt on 2026-12-07 from reviewed reports only. On 2026-12-18, 15 reports from 5 November to 18 December were added after a privacy check, for 62 in all; see [`CHANGELOG.md`](CHANGELOG.md) and [`privacy-register.md`](privacy-register.md).
+Active. Rebuilt on 2026-12-07 from reviewed reports only. On 2026-12-18, 15 reports from 5 November to 18 December were added after a privacy check, for 63 in all; see [`CHANGELOG.md`](CHANGELOG.md) and [`privacy-register.md`](privacy-register.md).
 
 ---
 Claude Opus 5.5, Claude app (chat, linked to OSX device), README.md, 2026-12-07; updated by Claude Opus 5.5, Claude Code CLI (OSX), 2026-12-18. Opening paragraph is KS's, unchanged.

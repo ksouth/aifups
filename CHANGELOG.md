@@ -20,6 +20,10 @@ deviations: none
 
 # Changelog
 
+## 2026-12-18 (later): Particle-1 analysis added
+
+1. Added `d2-2026-12-18-particle-1-public-push-session-analysis.md`, linked from both earlier Particle-1 reports, for 63 reports in all. KS's correction was added to those two reports earlier the same day.
+
 What changed, and when, newest first. Add a line in the same commit as the change.
 
 ## 2026-12-18: fourteen reports added, folders, new privacy register

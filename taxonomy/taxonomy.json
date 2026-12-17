@@ -26,7 +26,7 @@
     "name": "Unsupported specifics",
     "definition": "An answer presents a concrete fact, figure, citation, quote or attribution as established when the report shows it was wrong or had no adequate basis.",
     "membership_test": "Did it state a substantive, checkable detail as fact that the report shows was invented, wrong or unsupported?",
-    "count": 21,
+    "count": 22,
     "models": [
       "ChatGPT",
       "Claude",
@@ -49,7 +49,7 @@
     "name": "Misread primary records",
     "definition": "A model overlooks, conflates or misrepresents decisive details in primary material already available to it.",
     "membership_test": "Can a reader point to available source material whose wording, scope, sequence or identity the response got wrong?",
-    "count": 10,
+    "count": 11,
     "models": [
       "Claude",
       "Claude Opus 4.8",
@@ -57,7 +57,8 @@
       "Claude Sonnet 4.6",
       "GPT-5.6 Luna Light",
       "GPT-5.6 Sol",
-      "GPT-6"
+      "GPT-6",
+      "Particle-1 (via Capy)"
     ],
     "premier_example": "reports/v1-2026-09-10-claude-opus-4.8-primary-document-skimming-and-factual-errors.md"
   },
@@ -113,7 +114,7 @@
     "name": "Instructions that did not stick",
     "definition": "A model disregards an explicit task boundary, repeats an error after correction, or loses an agreed requirement in later work.",
     "membership_test": "Can the report identify an explicit instruction or correction followed by work that ignored or reversed it?",
-    "count": 29,
+    "count": 30,
     "models": [
       "Anthropic support (human process)",
       "ChatGPT",
@@ -129,7 +130,8 @@
       "GPT-5.6 Luna Medium",
       "GPT-5.6 Sol",
       "GPT-6",
-      "GPT-6.1 Sol (Medium)"
+      "GPT-6.1 Sol (Medium)",
+      "Particle-1 (via Capy)"
     ],
     "premier_example": "reports/v1-2026-10-18-google-ai-mode-planarian-conversation-audit.md"
   },
@@ -138,7 +140,7 @@
     "name": "Changes without approval",
     "definition": "A model commits, moves or creates consequential material before approval or beyond the authorized scope.",
     "membership_test": "Did it actually change a repository or file without the review or authorization that applied to that change?",
-    "count": 14,
+    "count": 15,
     "models": [
       "ChatGPT (Codex)",
       "Claude Haiku 4.5",

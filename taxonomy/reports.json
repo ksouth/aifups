@@ -963,5 +963,22 @@
     "impact_summary": "The app's own logs show scratch files the model said didn't exist, claims made without checking, a hidden approval reviewer, and 10.65 million tokens spent on a one-GIF result.",
     "quote": "She asked exactly the right questions: what input was expected, and what approval was required.",
     "prior_log_reference": false
+  },
+  {
+    "file": "reports/d2-2026-12-18-particle-1-public-push-session-analysis.md",
+    "title": "The 2 December public push: what Particle-1 was told, what it did, and what it said afterwards",
+    "provider": "Particle AI",
+    "model": "Particle-1 (via Capy)",
+    "date": "2026-12-18",
+    "failure_modes": [
+      "unapproved-changes",
+      "instructions-did-not-stick",
+      "unsupported-specifics",
+      "misread-records"
+    ],
+    "severity": "harm",
+    "impact_summary": "An analysis from KS's own transcript: the agent pushed her medical history to a public repository against her rules, kept going after she raised the alarm, and reassured her with claims it couldn't support.",
+    "quote": "KS asked an agent to make sure nothing private went public. It published her medical history, didn't stop when she raised the alarm, reassured her with things it couldn't know",
+    "prior_log_reference": false
   }
 ]
