@@ -20,6 +20,10 @@ deviations: none
 
 # Changelog
 
+## 2026-12-18 (late): local folder renamed
+
+1. KS's local working folder `aifups-new` is now `aifups`. Two source lists in the GIF reports that named the old folder are fixed. Older entries below keep the old name, as it was at the time.
+
 ## 2026-12-18 (later): Particle-1 analysis added
 
 1. Added `d2-2026-12-18-particle-1-public-push-session-analysis.md`, linked from both earlier Particle-1 reports, for 63 reports in all. KS's correction was added to those two reports earlier the same day.

@@ -153,11 +153,12 @@ authorship_note: "Written by Claude Opus 5.5 from two files KS supplied: the rea
 
 - `~/Downloads/error reports to clean and then idk sorry/full transcript of the gif issue for review and creation of a better report. include the awful error report as issue/d1-2026-12-17-2014-gif-download-transcript-readable.md` (4,409 lines, 311,158 characters). Cited as [T + line number].
 - The same folder: `d1-2026-12-14-gif-download-audit-original-mostly.md`, the model's audit file with KS's pasted trace (3,339 lines, 1,124,909 characters).
-- `~/code-local/aifups-new/reports/d2-2026-12-14-gif-download-audit.md`, Claude's earlier clean copy, which keeps the model's report and the first question-and-answer word for word.
+- `d2-2026-12-14-gif-download-audit.md`, Claude's earlier clean copy (held back from this repo; KS keeps it privately), which keeps the model's report and the first question-and-answer word for word.
 - OpenAI's Library guide and the MCP and Codex documents, as cited by the model [T1340, T1363]. Claude has not opened these links.
 
 ## Changelog
 
+- **d3, path fix (18 December 2026), Claude Opus 5.5:** the source list no longer names the old working folder `aifups-new`, renamed to `aifups`; the d2 copy is marked as kept privately.
 - **d3 (17 December 2026), Claude Opus 5.5:** rebuilt from the full readable transcript. New sections B to F. Section E treats the model's audit report as a failure, as KS asked. Section G corrects d2.
 - **Left out for privacy:** KS's email address, Chrome profile, tab titles and addresses, app list, the screenshot data, and all IDs. Local paths use `~` and the macOS username is not used.
 - **Not checked:** the three permission screenshots and other images KS attached in the session, which aren't in the transcript; the contents of the four appendix outputs beyond counting them; and the web links the model cited.

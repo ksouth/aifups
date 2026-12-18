@@ -213,9 +213,11 @@ All read-only, 18 December 2026:
 - `~/Downloads/chatgpt_codex_log.csv` (156 entries) and `~/Desktop/chatgpt_codex_log.csv`, the same list with different quoting.
 - `~/Desktop/chatgpt_codex_accessed_90m.csv`, `~/Desktop/chatgpt_codex_accessed_135m.csv` (144 entries), and `~/Desktop/chatgpt_codex_live_open.txt` (443 lines). Only skimmed for this draft.
 - `/private/tmp/` directory listing, for the files still there.
-- `d3-2026-12-14-gif-download-audit.md` in `~/code-local/aifups-new/reports/`.
+- [`d3-2026-12-14-gif-download-audit.md`](d3-2026-12-14-gif-download-audit.md), in this repo's `reports/` folder.
 
 ## Changelog
+
+- **d2, path fix (18 December 2026), Claude Opus 5.5:** the link to the d3 GIF report now points inside this repo, not to the old working folder `aifups-new`.
 
 - **d2, privacy edit (18 December 2026), Claude Opus 5.5:** after a review by KS's audit agent, and with her approval: the remaining sign-in file path is removed, paragraph 20 is reduced to a note, the topics of her other sessions are no longer listed, a working question to KS is removed, and the status now says published. Claude had missed the remaining path in the earlier public edit.
 
